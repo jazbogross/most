@@ -1,0 +1,17 @@
+{
+  "@context": {
+    "site": "urn:solidary:type:site",
+    "index": "urn:solidary:type:index",
+    "connection": "urn:solidary:type:connection",
+    "site_id": "urn:solidary:term:site_id",
+    "connections": {
+      "@id": "urn:solidary:term:connections",
+      "@container": "@set"
+    },
+    "connected_site": "urn:solidary:term:connected_site"
+  },
+  "@id": "https://jazbogross.github.io/most",
+  "@type": "site",
+  "site_id": "0c7db87f-df28-4ec2-aae7-bc3c3195b663",
+  "connections": []
+}
