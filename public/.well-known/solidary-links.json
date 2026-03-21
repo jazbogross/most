@@ -13,5 +13,15 @@
   "@id": "https://jazbogross.github.io/most",
   "@type": "site",
   "site_id": "0c7db87f-df28-4ec2-aae7-bc3c3195b663",
-  "connections": []
+  "connections": [
+    {
+      "@id": "urn:uuid:d589bc16-527c-4e9a-b0ce-d34a08d6182e",
+      "@type": "connection",
+      "connected_site": {
+        "@id": "https://solidary.netlify.app",
+        "@type": "index",
+        "site_id": "cce75c1e-db27-429a-a8b1-213c4ea4f986"
+      }
+    }
+  ]
 }
